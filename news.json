@@ -1,8 +1,40 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-04T05:55:13+00:00",
-  "last_attempt_at": "2026-12-04T05:55:13+00:00",
+  "updated_at": "2026-12-05T14:18:41+00:00",
+  "last_attempt_at": "2026-12-05T14:18:41+00:00",
   "items": [
+    {
+      "id": "d8ba10e1da41ad71176a",
+      "category": "Ekonomi",
+      "title": "Aylık Fiyat Gelişmeleri (Kasım 2026)",
+      "summary": "",
+      "source": "TCMB Yayınlar",
+      "url": "https://www.tcmb.gov.tr/wps/wcm/connect/568ed898-3ec0-4bc7-9f13-a900f983750b/Afiyatkasim26.pdf?MOD=AJPERES",
+      "published_at": "2026-12-04",
+      "published_at_raw": "4 Ara 2026 18:00:00",
+      "effective_at": null,
+      "business_impact": "",
+      "content_type": "official_headline",
+      "review_status": "source_only",
+      "verified": false,
+      "source_verified": true
+    },
+    {
+      "id": "9f32c84cd240062b1d1c",
+      "category": "SGK",
+      "title": "Sosyal Güvenlik Denetmen Yardımcısı Yedek Sırada Başarılı Olan Adayların Tercih İşlemlerine İlişkin Duyuru",
+      "summary": "",
+      "source": "SGK Duyurular",
+      "url": "https://www.sgk.gov.tr/duyuru/detay/Sosyal-Guvenlik-Denetmen-Yardimcisi-Yedek-Sirada-Basarili-Olan-Adaylarin-Tercih-Islemlerine-Iliskin-Duyuru-2026-12-04-02-29-07",
+      "published_at": "2026-12-04",
+      "published_at_raw": "4 Aralık 2026",
+      "effective_at": null,
+      "business_impact": "",
+      "content_type": "official_headline",
+      "review_status": "source_only",
+      "verified": false,
+      "source_verified": true
+    },
     {
       "id": "04b898bb0e703ebfdfad",
       "category": "SGK",
@@ -1145,34 +1177,34 @@
       "name": "TCMB Basın Duyuruları",
       "url": "https://www.tcmb.gov.tr/wps/wcm/connect/TR/TCMB%2BTR/Bottom%2BMenu/Diger/RSS/Basin%2BDuyurulari",
       "category": "Ekonomi",
-      "checked_at": "2026-12-04T05:55:13+00:00",
+      "checked_at": "2026-12-05T14:18:41+00:00",
       "status": "ok",
       "item_count": 20,
-      "last_success_at": "2026-12-04T05:55:13+00:00"
+      "last_success_at": "2026-12-05T14:18:41+00:00"
     },
     {
       "name": "TCMB Yayınlar",
       "url": "https://www.tcmb.gov.tr/wps/wcm/connect/TR/TCMB%2BTR/Bottom%2BMenu/Diger/RSS/Yayinlar",
       "category": "Ekonomi",
-      "checked_at": "2026-12-04T05:55:13+00:00",
+      "checked_at": "2026-12-05T14:18:41+00:00",
       "status": "ok",
       "item_count": 17,
-      "last_success_at": "2026-12-04T05:55:13+00:00"
+      "last_success_at": "2026-12-05T14:18:41+00:00"
     },
     {
       "name": "SGK Duyurular",
       "url": "https://www.sgk.gov.tr/duyuru",
       "category": "SGK",
-      "checked_at": "2026-12-04T05:55:13+00:00",
+      "checked_at": "2026-12-05T14:18:41+00:00",
       "status": "ok",
       "item_count": 10,
-      "last_success_at": "2026-12-04T05:55:13+00:00"
+      "last_success_at": "2026-12-05T14:18:41+00:00"
     },
     {
       "name": "Gelir İdaresi Başkanlığı",
       "url": "https://www.gib.gov.tr/",
       "category": "Vergi",
-      "checked_at": "2026-12-04T05:55:13+00:00",
+      "checked_at": "2026-12-05T14:18:41+00:00",
       "status": "manual",
       "message": "Dinamik site için kararlı veri erişimi henüz doğrulanmadı. Resmî siteyi açabilirsiniz."
     },
@@ -1180,7 +1212,7 @@
       "name": "Resmî Gazete",
       "url": "https://www.resmigazete.gov.tr/",
       "category": "Mevzuat",
-      "checked_at": "2026-12-04T05:55:13+00:00",
+      "checked_at": "2026-12-05T14:18:41+00:00",
       "status": "manual",
       "message": "RSS erişimi testte zaman aşımına uğradı. Otomatik akış bağlı değil; resmî siteyi açabilirsiniz."
     }
