@@ -1,8 +1,72 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-16T01:07:00+00:00",
-  "last_attempt_at": "2026-12-16T01:07:00+00:00",
+  "updated_at": "2026-12-16T15:56:50+00:00",
+  "last_attempt_at": "2026-12-16T15:56:50+00:00",
   "items": [
+    {
+      "id": "ce7f4c0da4c96cf9524f",
+      "category": "SGK",
+      "title": "Bedeli Ödenecek İlaçlar Listesinde Yapılan Düzenlemeler Hakkında Duyuru 2026/49",
+      "summary": "",
+      "source": "SGK Duyurular",
+      "url": "https://www.sgk.gov.tr/duyuru/detay/Bedeli-Odenecek-Ilaclar-Listesinde-Yapilan-Duzenlemeler-Hakkinda-Duyuru-202649-2026-12-16-04-54-39",
+      "published_at": "2026-12-16",
+      "published_at_raw": "16 Aralık 2026",
+      "effective_at": null,
+      "business_impact": "",
+      "content_type": "official_headline",
+      "review_status": "source_only",
+      "verified": false,
+      "source_verified": true
+    },
+    {
+      "id": "2c1d30d90ce9e1a77009",
+      "category": "SGK",
+      "title": "Sistem Altyapı İyileştirme Çalışması Hakkında",
+      "summary": "",
+      "source": "SGK Duyurular",
+      "url": "https://www.sgk.gov.tr/duyuru/detay/Sistem-Altyapi-Iyilestirme-Calismasi-Hakkinda-2026-12-16-02-22-53",
+      "published_at": "2026-12-16",
+      "published_at_raw": "16 Aralık 2026",
+      "effective_at": null,
+      "business_impact": "",
+      "content_type": "official_headline",
+      "review_status": "source_only",
+      "verified": false,
+      "source_verified": true
+    },
+    {
+      "id": "494044a4c14152d73df7",
+      "category": "SGK",
+      "title": "12/12/2026 Tarihli ve 33458 Sayılı Resmî Gazete’de Yayımlanan “Sosyal Güvenlik Kurumu Sağlık Uygulama Tebliğinde Değişiklik Yapılmasına Dair Tebliğ\"",
+      "summary": "",
+      "source": "SGK Duyurular",
+      "url": "https://www.sgk.gov.tr/duyuru/detay/12122026-Tarihli-ve-33458-Sayili-Resm-Gazetede-Yayimlanan-Sosyal-Guvenlik-Kurumu-Saglik-Uygulama-Tebliginde-Degisiklik-Yapilmasina-Dair-Teblig-2026-12-15-09-29-45",
+      "published_at": "2026-12-15",
+      "published_at_raw": "15 Aralık 2026",
+      "effective_at": null,
+      "business_impact": "",
+      "content_type": "official_headline",
+      "review_status": "source_only",
+      "verified": false,
+      "source_verified": true
+    },
+    {
+      "id": "05dba68aef8ea1feab65",
+      "category": "SGK",
+      "title": "12/12/2026 SUT Değişiklik Tebliği İşlenmiş Güncel 2013 SUT",
+      "summary": "",
+      "source": "SGK Duyurular",
+      "url": "https://www.sgk.gov.tr/duyuru/detay/12122026-SUT-Degisiklik-Tebligi-Islenmis-Guncel-2013-SUT-2026-12-15-09-25-03",
+      "published_at": "2026-12-15",
+      "published_at_raw": "15 Aralık 2026",
+      "effective_at": null,
+      "business_impact": "",
+      "content_type": "official_headline",
+      "review_status": "source_only",
+      "verified": false,
+      "source_verified": true
+    },
     {
       "id": "e293a3e328a80bb171f2",
       "category": "Ekonomi",
@@ -1241,34 +1305,34 @@
       "name": "TCMB Basın Duyuruları",
       "url": "https://www.tcmb.gov.tr/wps/wcm/connect/TR/TCMB%2BTR/Bottom%2BMenu/Diger/RSS/Basin%2BDuyurulari",
       "category": "Ekonomi",
-      "checked_at": "2026-12-16T01:07:00+00:00",
+      "checked_at": "2026-12-16T15:56:50+00:00",
       "status": "ok",
       "item_count": 20,
-      "last_success_at": "2026-12-16T01:07:00+00:00"
+      "last_success_at": "2026-12-16T15:56:50+00:00"
     },
     {
       "name": "TCMB Yayınlar",
       "url": "https://www.tcmb.gov.tr/wps/wcm/connect/TR/TCMB%2BTR/Bottom%2BMenu/Diger/RSS/Yayinlar",
       "category": "Ekonomi",
-      "checked_at": "2026-12-16T01:07:00+00:00",
+      "checked_at": "2026-12-16T15:56:50+00:00",
       "status": "ok",
       "item_count": 17,
-      "last_success_at": "2026-12-16T01:07:00+00:00"
+      "last_success_at": "2026-12-16T15:56:50+00:00"
     },
     {
       "name": "SGK Duyurular",
       "url": "https://www.sgk.gov.tr/duyuru",
       "category": "SGK",
-      "checked_at": "2026-12-16T01:07:00+00:00",
+      "checked_at": "2026-12-16T15:56:50+00:00",
       "status": "ok",
       "item_count": 10,
-      "last_success_at": "2026-12-16T01:07:00+00:00"
+      "last_success_at": "2026-12-16T15:56:50+00:00"
     },
     {
       "name": "Gelir İdaresi Başkanlığı",
       "url": "https://www.gib.gov.tr/",
       "category": "Vergi",
-      "checked_at": "2026-12-16T01:07:00+00:00",
+      "checked_at": "2026-12-16T15:56:50+00:00",
       "status": "manual",
       "message": "Dinamik site için kararlı veri erişimi henüz doğrulanmadı. Resmî siteyi açabilirsiniz."
     },
@@ -1276,7 +1340,7 @@
       "name": "Resmî Gazete",
       "url": "https://www.resmigazete.gov.tr/",
       "category": "Mevzuat",
-      "checked_at": "2026-12-16T01:07:00+00:00",
+      "checked_at": "2026-12-16T15:56:50+00:00",
       "status": "manual",
       "message": "RSS erişimi testte zaman aşımına uğradı. Otomatik akış bağlı değil; resmî siteyi açabilirsiniz."
     }
