@@ -1,8 +1,88 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-18T11:15:34+00:00",
-  "last_attempt_at": "2026-12-18T11:15:34+00:00",
+  "updated_at": "2026-12-19T10:44:06+00:00",
+  "last_attempt_at": "2026-12-19T10:44:06+00:00",
   "items": [
+    {
+      "id": "f151ecb99ad22cff4d7f",
+      "category": "SGK",
+      "title": "2027 Yılı Sosyal Güvenlik Kurumu Vakıf Üniversitelerinden Sağlık Hizmeti Satın Alım Sözleşmesi",
+      "summary": "",
+      "source": "SGK Duyurular",
+      "url": "https://www.sgk.gov.tr/duyuru/detay/2027-Yili-Sosyal-Guvenlik-Kurumu-Vakif-Universitelerinden-Saglik-Hizmeti-Satin-Alim-Sozlesmesi-2026-12-18-04-54-18",
+      "published_at": "2026-12-18",
+      "published_at_raw": "18 Aralık 2026",
+      "effective_at": null,
+      "business_impact": "",
+      "content_type": "official_headline",
+      "review_status": "source_only",
+      "verified": false,
+      "source_verified": true
+    },
+    {
+      "id": "d6939057ddc909acdcf9",
+      "category": "SGK",
+      "title": "2027 Yılı Sosyal Güvenlik Kurumu Özel Diyaliz Merkezlerinden Sağlık Hizmeti Satın Alım Sözleşmesi",
+      "summary": "",
+      "source": "SGK Duyurular",
+      "url": "https://www.sgk.gov.tr/duyuru/detay/2027-Yili-Sosyal-Guvenlik-Kurumu-Ozel-Diyaliz-Merkezlerinden-Saglik-Hizmeti-Satin-Alim-Sozlesmesi-2026-12-18-04-50-22",
+      "published_at": "2026-12-18",
+      "published_at_raw": "18 Aralık 2026",
+      "effective_at": null,
+      "business_impact": "",
+      "content_type": "official_headline",
+      "review_status": "source_only",
+      "verified": false,
+      "source_verified": true
+    },
+    {
+      "id": "b8d0e5b08d181905804f",
+      "category": "Ekonomi",
+      "title": "2027 Para Politikası",
+      "summary": "",
+      "source": "TCMB Yayınlar",
+      "url": "https://www.tcmb.gov.tr/wps/wcm/connect/ea5d7e65-1943-4d8e-9178-3a1b3e1010db/2027_Para_Politikas%C4%B1_Metni.pdf?MOD=AJPERES",
+      "published_at": "2026-12-18",
+      "published_at_raw": "18 Ara 2026 00:00:00",
+      "effective_at": null,
+      "business_impact": "",
+      "content_type": "official_headline",
+      "review_status": "source_only",
+      "verified": false,
+      "source_verified": true
+    },
+    {
+      "id": "a48c229cbe28584f73d8",
+      "category": "SGK",
+      "title": "2027 Yılı Sosyal Güvenlik Kurumu Özel Sağlık Hizmeti Sunucularından Sağlık Hizmeti Satın Alım Sözleşmesi",
+      "summary": "",
+      "source": "SGK Duyurular",
+      "url": "https://www.sgk.gov.tr/duyuru/detay/2027-Yili-Sosyal-Guvenlik-Kurumu-Ozel-Saglik-Hizmeti-Sunucularindan-Saglik-Hizmeti-Satin-Alim-Sozlesmesi-2026-12-18-04-50-49",
+      "published_at": "2026-12-18",
+      "published_at_raw": "18 Aralık 2026",
+      "effective_at": null,
+      "business_impact": "",
+      "content_type": "official_headline",
+      "review_status": "source_only",
+      "verified": false,
+      "source_verified": true
+    },
+    {
+      "id": "5963e7cac0f50ebc9db8",
+      "category": "SGK",
+      "title": "2027 Yılı Sosyal Güvenlik Kurumu Tıp Fakülteleri Bulunan Vakıf Üniversiteleri İle İş Birliği Protokolü Bulunan Özel Hastanelerden Sağlık Hizmeti Satın Alım Sözleşmesi",
+      "summary": "",
+      "source": "SGK Duyurular",
+      "url": "https://www.sgk.gov.tr/duyuru/detay/2027-Yili-Sosyal-Guvenlik-Kurumu-Tip-Fakulteleri-Bulunan-Vakif-Universiteleri-Ile-Is-Birligi-Protokolu-Bulunan-Ozel-Hastanelerden-Saglik-Hizmeti-2026-12-18-04-51-22",
+      "published_at": "2026-12-18",
+      "published_at_raw": "18 Aralık 2026",
+      "effective_at": null,
+      "business_impact": "",
+      "content_type": "official_headline",
+      "review_status": "source_only",
+      "verified": false,
+      "source_verified": true
+    },
     {
       "id": "fee8d90187174cb3e1f6",
       "category": "Ekonomi",
@@ -1321,34 +1401,34 @@
       "name": "TCMB Basın Duyuruları",
       "url": "https://www.tcmb.gov.tr/wps/wcm/connect/TR/TCMB%2BTR/Bottom%2BMenu/Diger/RSS/Basin%2BDuyurulari",
       "category": "Ekonomi",
-      "checked_at": "2026-12-18T11:15:34+00:00",
+      "checked_at": "2026-12-19T10:44:06+00:00",
       "status": "ok",
       "item_count": 20,
-      "last_success_at": "2026-12-18T11:15:34+00:00"
+      "last_success_at": "2026-12-19T10:44:06+00:00"
     },
     {
       "name": "TCMB Yayınlar",
       "url": "https://www.tcmb.gov.tr/wps/wcm/connect/TR/TCMB%2BTR/Bottom%2BMenu/Diger/RSS/Yayinlar",
       "category": "Ekonomi",
-      "checked_at": "2026-12-18T11:15:34+00:00",
+      "checked_at": "2026-12-19T10:44:06+00:00",
       "status": "ok",
       "item_count": 17,
-      "last_success_at": "2026-12-18T11:15:34+00:00"
+      "last_success_at": "2026-12-19T10:44:06+00:00"
     },
     {
       "name": "SGK Duyurular",
       "url": "https://www.sgk.gov.tr/duyuru",
       "category": "SGK",
-      "checked_at": "2026-12-18T11:15:34+00:00",
+      "checked_at": "2026-12-19T10:44:06+00:00",
       "status": "ok",
       "item_count": 10,
-      "last_success_at": "2026-12-18T11:15:34+00:00"
+      "last_success_at": "2026-12-19T10:44:06+00:00"
     },
     {
       "name": "Gelir İdaresi Başkanlığı",
       "url": "https://www.gib.gov.tr/",
       "category": "Vergi",
-      "checked_at": "2026-12-18T11:15:34+00:00",
+      "checked_at": "2026-12-19T10:44:06+00:00",
       "status": "manual",
       "message": "Dinamik site için kararlı veri erişimi henüz doğrulanmadı. Resmî siteyi açabilirsiniz."
     },
@@ -1356,7 +1436,7 @@
       "name": "Resmî Gazete",
       "url": "https://www.resmigazete.gov.tr/",
       "category": "Mevzuat",
-      "checked_at": "2026-12-18T11:15:34+00:00",
+      "checked_at": "2026-12-19T10:44:06+00:00",
       "status": "manual",
       "message": "RSS erişimi testte zaman aşımına uğradı. Otomatik akış bağlı değil; resmî siteyi açabilirsiniz."
     }
