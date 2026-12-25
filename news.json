@@ -1,8 +1,40 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-24T12:23:58+00:00",
-  "last_attempt_at": "2026-12-24T12:23:58+00:00",
+  "updated_at": "2026-12-25T12:09:46+00:00",
+  "last_attempt_at": "2026-12-25T12:09:46+00:00",
   "items": [
+    {
+      "id": "50e483cae825966d8274",
+      "category": "SGK",
+      "title": "2026/2. Dönem Tıbbi Ve Ekonomik Değerlendirme Komisyonu Kararlarına İstinaden Bedeli Ödenecek İlaçlar Listesinde Yapılan Düzenlemeler Hakkında Duyuru",
+      "summary": "",
+      "source": "SGK Duyurular",
+      "url": "https://www.sgk.gov.tr/duyuru/detay/20262-Donem-Tibbi-Ve-Ekonomik-Degerlendirme-Komisyonu-Kararlarina-Istinaden-Bedeli-Odenecek-Ilaclar-Listesinde-Yapilan-Duzenlemeler-Hakkinda-Duyuru-2026-12-25-10-09-19",
+      "published_at": "2026-12-25",
+      "published_at_raw": "25 Aralık 2026",
+      "effective_at": null,
+      "business_impact": "",
+      "content_type": "official_headline",
+      "review_status": "source_only",
+      "verified": false,
+      "source_verified": true
+    },
+    {
+      "id": "3be57767e2edfc02c702",
+      "category": "SGK",
+      "title": "2027 Yılı Sosyal Güvenlik Kurumu ile Sağlık Hizmeti Sunucuları Arasında Yapılan Sağlık Hizmeti Satın Alım Sözleşmeleri Hakkında",
+      "summary": "",
+      "source": "SGK Duyurular",
+      "url": "https://www.sgk.gov.tr/duyuru/detay/2027-Yili-Sosyal-Guvenlik-Kurumu-ile-Saglik-Hizmeti--Sunuculari-Arasinda-Yapilan-Saglik-Hizmeti-Satin-Alim-Sozlesmeleri-Hakkinda-2026-12-24-04-50-18",
+      "published_at": "2026-12-24",
+      "published_at_raw": "24 Aralık 2026",
+      "effective_at": null,
+      "business_impact": "",
+      "content_type": "official_headline",
+      "review_status": "source_only",
+      "verified": false,
+      "source_verified": true
+    },
     {
       "id": "138a3dd0958c466df511",
       "category": "SGK",
@@ -1497,34 +1529,34 @@
       "name": "TCMB Basın Duyuruları",
       "url": "https://www.tcmb.gov.tr/wps/wcm/connect/TR/TCMB%2BTR/Bottom%2BMenu/Diger/RSS/Basin%2BDuyurulari",
       "category": "Ekonomi",
-      "checked_at": "2026-12-24T12:23:58+00:00",
+      "checked_at": "2026-12-25T12:09:46+00:00",
       "status": "ok",
       "item_count": 20,
-      "last_success_at": "2026-12-24T12:23:58+00:00"
+      "last_success_at": "2026-12-25T12:09:46+00:00"
     },
     {
       "name": "TCMB Yayınlar",
       "url": "https://www.tcmb.gov.tr/wps/wcm/connect/TR/TCMB%2BTR/Bottom%2BMenu/Diger/RSS/Yayinlar",
       "category": "Ekonomi",
-      "checked_at": "2026-12-24T12:23:58+00:00",
+      "checked_at": "2026-12-25T12:09:46+00:00",
       "status": "ok",
       "item_count": 17,
-      "last_success_at": "2026-12-24T12:23:58+00:00"
+      "last_success_at": "2026-12-25T12:09:46+00:00"
     },
     {
       "name": "SGK Duyurular",
       "url": "https://www.sgk.gov.tr/duyuru",
       "category": "SGK",
-      "checked_at": "2026-12-24T12:23:58+00:00",
+      "checked_at": "2026-12-25T12:09:46+00:00",
       "status": "ok",
       "item_count": 10,
-      "last_success_at": "2026-12-24T12:23:58+00:00"
+      "last_success_at": "2026-12-25T12:09:46+00:00"
     },
     {
       "name": "Gelir İdaresi Başkanlığı",
       "url": "https://www.gib.gov.tr/",
       "category": "Vergi",
-      "checked_at": "2026-12-24T12:23:58+00:00",
+      "checked_at": "2026-12-25T12:09:46+00:00",
       "status": "manual",
       "message": "Dinamik site için kararlı veri erişimi henüz doğrulanmadı. Resmî siteyi açabilirsiniz."
     },
@@ -1532,7 +1564,7 @@
       "name": "Resmî Gazete",
       "url": "https://www.resmigazete.gov.tr/",
       "category": "Mevzuat",
-      "checked_at": "2026-12-24T12:23:58+00:00",
+      "checked_at": "2026-12-25T12:09:46+00:00",
       "status": "manual",
       "message": "RSS erişimi testte zaman aşımına uğradı. Otomatik akış bağlı değil; resmî siteyi açabilirsiniz."
     }
