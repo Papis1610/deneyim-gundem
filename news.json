@@ -1,8 +1,40 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-25T12:09:46+00:00",
-  "last_attempt_at": "2026-12-25T12:09:46+00:00",
+  "updated_at": "2026-12-26T11:38:46+00:00",
+  "last_attempt_at": "2026-12-26T11:38:46+00:00",
   "items": [
+    {
+      "id": "fb328899e6638da7773d",
+      "category": "SGK",
+      "title": "Sosyal Güvenlik Kurumu 2027 Yılı Tıbbi Malzeme Sözleşmeleri Hakkında",
+      "summary": "",
+      "source": "SGK Duyurular",
+      "url": "https://www.sgk.gov.tr/duyuru/detay/Sosyal-Guvenlik-Kurumu-2027-Yili-Tibbi-Malzeme-Sozlesmeleri-Hakkinda-2026-12-25-04-50-54",
+      "published_at": "2026-12-25",
+      "published_at_raw": "25 Aralık 2026",
+      "effective_at": null,
+      "business_impact": "",
+      "content_type": "official_headline",
+      "review_status": "source_only",
+      "verified": false,
+      "source_verified": true
+    },
+    {
+      "id": "df901c3ae1f5165a0cd3",
+      "category": "SGK",
+      "title": "Sosyal Güvenlik Kurumu ile Resmî Kurumlar/Resmi Sağlık Kurumları Arasında Ismarlama Protez Ve Ortez Temininine İlişkin Sözleşme Hakkında",
+      "summary": "",
+      "source": "SGK Duyurular",
+      "url": "https://www.sgk.gov.tr/duyuru/detay/Sosyal-Guvenlik-Kurumu-ile-Resm-KurumlarResmi-Saglik-Kurumlari-Arasinda-Ismarlama-Protez-Ve-Ortez-Temininine-Iliskin-Sozlesme-Hakkinda-2026-12-25-04-51-24",
+      "published_at": "2026-12-25",
+      "published_at_raw": "25 Aralık 2026",
+      "effective_at": null,
+      "business_impact": "",
+      "content_type": "official_headline",
+      "review_status": "source_only",
+      "verified": false,
+      "source_verified": true
+    },
     {
       "id": "50e483cae825966d8274",
       "category": "SGK",
@@ -1529,34 +1561,34 @@
       "name": "TCMB Basın Duyuruları",
       "url": "https://www.tcmb.gov.tr/wps/wcm/connect/TR/TCMB%2BTR/Bottom%2BMenu/Diger/RSS/Basin%2BDuyurulari",
       "category": "Ekonomi",
-      "checked_at": "2026-12-25T12:09:46+00:00",
+      "checked_at": "2026-12-26T11:38:46+00:00",
       "status": "ok",
       "item_count": 20,
-      "last_success_at": "2026-12-25T12:09:46+00:00"
+      "last_success_at": "2026-12-26T11:38:46+00:00"
     },
     {
       "name": "TCMB Yayınlar",
       "url": "https://www.tcmb.gov.tr/wps/wcm/connect/TR/TCMB%2BTR/Bottom%2BMenu/Diger/RSS/Yayinlar",
       "category": "Ekonomi",
-      "checked_at": "2026-12-25T12:09:46+00:00",
+      "checked_at": "2026-12-26T11:38:46+00:00",
       "status": "ok",
       "item_count": 17,
-      "last_success_at": "2026-12-25T12:09:46+00:00"
+      "last_success_at": "2026-12-26T11:38:46+00:00"
     },
     {
       "name": "SGK Duyurular",
       "url": "https://www.sgk.gov.tr/duyuru",
       "category": "SGK",
-      "checked_at": "2026-12-25T12:09:46+00:00",
+      "checked_at": "2026-12-26T11:38:46+00:00",
       "status": "ok",
       "item_count": 10,
-      "last_success_at": "2026-12-25T12:09:46+00:00"
+      "last_success_at": "2026-12-26T11:38:46+00:00"
     },
     {
       "name": "Gelir İdaresi Başkanlığı",
       "url": "https://www.gib.gov.tr/",
       "category": "Vergi",
-      "checked_at": "2026-12-25T12:09:46+00:00",
+      "checked_at": "2026-12-26T11:38:46+00:00",
       "status": "manual",
       "message": "Dinamik site için kararlı veri erişimi henüz doğrulanmadı. Resmî siteyi açabilirsiniz."
     },
@@ -1564,7 +1596,7 @@
       "name": "Resmî Gazete",
       "url": "https://www.resmigazete.gov.tr/",
       "category": "Mevzuat",
-      "checked_at": "2026-12-25T12:09:46+00:00",
+      "checked_at": "2026-12-26T11:38:46+00:00",
       "status": "manual",
       "message": "RSS erişimi testte zaman aşımına uğradı. Otomatik akış bağlı değil; resmî siteyi açabilirsiniz."
     }
