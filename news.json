@@ -1,8 +1,56 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-30T12:47:45+00:00",
-  "last_attempt_at": "2026-12-30T12:47:45+00:00",
+  "updated_at": "2026-12-31T13:02:41+00:00",
+  "last_attempt_at": "2026-12-31T13:02:41+00:00",
   "items": [
+    {
+      "id": "f7d40b8bd6a15f57457e",
+      "category": "SGK",
+      "title": "2027 Yılı Sosyal Güvenlik Kurumu Başvuru Fiyat Tarifesine İlişkin Duyuru",
+      "summary": "",
+      "source": "SGK Duyurular",
+      "url": "https://www.sgk.gov.tr/duyuru/detay/2027-Yili-Sosyal-Guvenlik-Kurumu--Basvuru-Fiyat-Tarifesine-Iliskin-Duyuru-2026-12-31-03-46-45",
+      "published_at": "2026-12-31",
+      "published_at_raw": "31 Aralık 2026",
+      "effective_at": null,
+      "business_impact": "",
+      "content_type": "official_headline",
+      "review_status": "source_only",
+      "verified": false,
+      "source_verified": true
+    },
+    {
+      "id": "0dad01ff3945fad633cd",
+      "category": "SGK",
+      "title": "Sosyal Güvenlik Kurumuna Ödenecek Başvuru, Aidat, İşlem Ve Sözleşme Ücretlerine İlişkin Usul Ve Esaslar Hakkında Duyuru",
+      "summary": "",
+      "source": "SGK Duyurular",
+      "url": "https://www.sgk.gov.tr/duyuru/detay/Sosyal-Guvenlik-Kurumuna-Odenecek-Basvuru-Aidat-Islem-Ve-Sozlesme-Ucretlerine-Iliskin-Usul-Ve-Esaslar-Hakkinda-Duyuru-2026-12-31-03-43-33",
+      "published_at": "2026-12-31",
+      "published_at_raw": "31 Aralık 2026",
+      "effective_at": null,
+      "business_impact": "",
+      "content_type": "official_headline",
+      "review_status": "source_only",
+      "verified": false,
+      "source_verified": true
+    },
+    {
+      "id": "fa60dc54c07ff37f8036",
+      "category": "SGK",
+      "title": "Bedeli Ödenecek İlaçlar Listesinde Yapılan Düzenlemeler Hakkında Duyuru 2027/01",
+      "summary": "",
+      "source": "SGK Duyurular",
+      "url": "https://www.sgk.gov.tr/duyuru/detay/Bedeli-Odenecek-Ilaclar-Listesinde-Yapilan-Duzenlemeler-Hakkinda-Duyuru-202701-2026-12-30-08-53-36",
+      "published_at": "2026-12-30",
+      "published_at_raw": "30 Aralık 2026",
+      "effective_at": null,
+      "business_impact": "",
+      "content_type": "official_headline",
+      "review_status": "source_only",
+      "verified": false,
+      "source_verified": true
+    },
     {
       "id": "62cf88d4a4c505a2539e",
       "category": "SGK",
@@ -1577,34 +1625,34 @@
       "name": "TCMB Basın Duyuruları",
       "url": "https://www.tcmb.gov.tr/wps/wcm/connect/TR/TCMB%2BTR/Bottom%2BMenu/Diger/RSS/Basin%2BDuyurulari",
       "category": "Ekonomi",
-      "checked_at": "2026-12-30T12:47:45+00:00",
+      "checked_at": "2026-12-31T13:02:41+00:00",
       "status": "ok",
       "item_count": 20,
-      "last_success_at": "2026-12-30T12:47:45+00:00"
+      "last_success_at": "2026-12-31T13:02:41+00:00"
     },
     {
       "name": "TCMB Yayınlar",
       "url": "https://www.tcmb.gov.tr/wps/wcm/connect/TR/TCMB%2BTR/Bottom%2BMenu/Diger/RSS/Yayinlar",
       "category": "Ekonomi",
-      "checked_at": "2026-12-30T12:47:45+00:00",
+      "checked_at": "2026-12-31T13:02:41+00:00",
       "status": "ok",
       "item_count": 17,
-      "last_success_at": "2026-12-30T12:47:45+00:00"
+      "last_success_at": "2026-12-31T13:02:41+00:00"
     },
     {
       "name": "SGK Duyurular",
       "url": "https://www.sgk.gov.tr/duyuru",
       "category": "SGK",
-      "checked_at": "2026-12-30T12:47:45+00:00",
+      "checked_at": "2026-12-31T13:02:41+00:00",
       "status": "ok",
       "item_count": 10,
-      "last_success_at": "2026-12-30T12:47:45+00:00"
+      "last_success_at": "2026-12-31T13:02:41+00:00"
     },
     {
       "name": "Gelir İdaresi Başkanlığı",
       "url": "https://www.gib.gov.tr/",
       "category": "Vergi",
-      "checked_at": "2026-12-30T12:47:45+00:00",
+      "checked_at": "2026-12-31T13:02:41+00:00",
       "status": "manual",
       "message": "Dinamik site için kararlı veri erişimi henüz doğrulanmadı. Resmî siteyi açabilirsiniz."
     },
@@ -1612,7 +1660,7 @@
       "name": "Resmî Gazete",
       "url": "https://www.resmigazete.gov.tr/",
       "category": "Mevzuat",
-      "checked_at": "2026-12-30T12:47:45+00:00",
+      "checked_at": "2026-12-31T13:02:41+00:00",
       "status": "manual",
       "message": "RSS erişimi testte zaman aşımına uğradı. Otomatik akış bağlı değil; resmî siteyi açabilirsiniz."
     }
